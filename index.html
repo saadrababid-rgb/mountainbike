@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Summit Trails Bikes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__overlay"></div>
+    <nav class="nav">
+      <div class="nav__brand">Summit Trails</div>
+      <ul class="nav__links">
+        <li><a href="#shop">Bikes</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="hero__content">
+      <h1>Conquer Every Trail</h1>
+      <p>Premium mountain bikes built for adventure, engineered for performance.</p>
+      <a class="button button--primary" href="#shop">Shop Bikes</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="section section--light">
+      <div class="section__inner">
+        <h2>Built for Riders, Trusted by Explorers</h2>
+        <p>
+          Summit Trails mountain bikes combine cutting-edge technology with rugged durability.
+          Whether you are tackling rocky descents or cruising forest singletracks, our bikes deliver
+          precision handling and all-day comfort.
+        </p>
+      </div>
+    </section>
+
+    <section id="shop" class="section">
+      <div class="section__inner">
+        <h2>Featured Bikes</h2>
+        <div class="product-grid">
+          <article class="product">
+            <img src="https://images.unsplash.com/photo-1463107971871-fbac9ddb920f?auto=format&fit=crop&w=700&q=80" alt="Summit Ridge 9 mountain bike">
+            <div class="product__info">
+              <h3>Summit Ridge 9</h3>
+              <p>Full-suspension carbon frame with 150mm travel for aggressive trail riding.</p>
+              <div class="product__footer">
+                <span class="product__price">$3,499</span>
+                <button class="button">View Details</button>
+              </div>
+            </div>
+          </article>
+          <article class="product">
+            <img src="https://images.unsplash.com/photo-1520951406211-14b5af584877?auto=format&fit=crop&w=700&q=80" alt="Summit Peak 7 mountain bike">
+            <div class="product__info">
+              <h3>Summit Peak 7</h3>
+              <p>Lightweight aluminum hardtail with responsive handling and premium components.</p>
+              <div class="product__footer">
+                <span class="product__price">$2,199</span>
+                <button class="button">View Details</button>
+              </div>
+            </div>
+          </article>
+          <article class="product">
+            <img src="https://images.unsplash.com/photo-1507038772087-2bf3db310e9e?auto=format&fit=crop&w=700&q=80" alt="Summit Scout 5 mountain bike">
+            <div class="product__info">
+              <h3>Summit Scout 5</h3>
+              <p>Versatile entry-level trail bike with reliable performance for new riders.</p>
+              <div class="product__footer">
+                <span class="product__price">$1,199</span>
+                <button class="button">View Details</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section section--light">
+      <div class="section__inner">
+        <h2>Rider Reviews</h2>
+        <div class="testimonials">
+          <figure class="testimonial">
+            <blockquote>
+              “The Summit Ridge 9 devours technical terrain. The suspension feels bottomless and the bike
+              climbs like a dream.”
+            </blockquote>
+            <figcaption>— Alex G., Enduro Racer</figcaption>
+          </figure>
+          <figure class="testimonial">
+            <blockquote>
+              “I wanted a bike that could handle weekend adventures. The Peak 7 is fast, fun, and
+              beautifully built.”
+            </blockquote>
+            <figcaption>— Maria L., Weekend Rider</figcaption>
+          </figure>
+          <figure class="testimonial">
+            <blockquote>
+              “As a new rider, the Scout 5 gave me confidence on the trails. The customer service was exceptional.”
+            </blockquote>
+            <figcaption>— Jordan P., New Rider</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="section__inner section__inner--split">
+        <div class="contact__info">
+          <h2>Visit Our Showroom</h2>
+          <p>
+            218 Summit Road<br>
+            Boulder, CO 80302<br>
+            (303) 555-0198
+          </p>
+          <p>Open Monday through Saturday, 9:00 AM – 6:00 PM.</p>
+        </div>
+        <form class="contact__form">
+          <h3>Book a Test Ride</h3>
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" required>
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com" required>
+          </label>
+          <label>
+            Preferred Bike
+            <select name="bike">
+              <option>Summit Ridge 9</option>
+              <option>Summit Peak 7</option>
+              <option>Summit Scout 5</option>
+            </select>
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="4" placeholder="Tell us about your ride goals"></textarea>
+          </label>
+          <button class="button button--primary" type="submit">Request Ride</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <p>© <span id="year"></span> Summit Trails Bikes. Ride beyond limits.</p>
+      <div class="footer__social">
+        <a href="https://www.instagram.com" aria-label="Instagram">Instagram</a>
+        <a href="https://www.facebook.com" aria-label="Facebook">Facebook</a>
+        <a href="https://www.youtube.com" aria-label="YouTube">YouTube</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
